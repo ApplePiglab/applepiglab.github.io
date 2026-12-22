@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "displayVersion": "V1.0",
+  "releaseDate": "2026-12-22",
+  "releaseChannel": "stable",
+  "platform": "windows",
+  "downloadUrl": "https://applepiglab.github.io/",
+  "sha256": "da4f8e22821e6e9b64445ef99671a9d3356ef6b2fee4f36b4deadd678ec3c78b",
+  "expires": "2027-12-22",
+  "releaseNotes": ["猪培根桌宠 Windows V1.0"],
+  "size": 41269682,
+  "mandatory": false,
+  "paused": false
+}
