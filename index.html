@@ -77,6 +77,16 @@ li svg{grid-row:span 2;width:50px;height:50px}
 li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 .help{margin:40px auto}.help h2{margin-bottom:12px}footer{font-size:12px}
 }
+#win .btn{transition:box-shadow .16s,transform .16s,background .16s}
+#win .btn[href]:hover{transform:translateY(-2px);background:#ef95a6}
+#win .btn[href]:active{transform:translateY(1px)}
+.btn[aria-disabled]{cursor:not-allowed}
+.help a{color:#94475a;text-underline-offset:4px;font-weight:600}
+.help h3{padding-left:4px}.help small{margin:3px 4px 12px}
+@media(min-width:921px) and (max-width:1150px){.btn{padding:0 10px;font-size:14px;gap:6px}.downloads{gap:8px}}
+@media(max-width:355px){.downloads{width:90%}.btn{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#win .btn{transition:none}}
+
 </style>
 </head>
 <body>
@@ -89,8 +99,8 @@ li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 <p class="lead">把喜欢的猪培根养在电脑上吧！</p>
 <p class="sub">陪你打字，陪你学习，也陪你偷偷摸鱼。</p>
 <div class="downloads">
-<div id="win" class="platform"><a class="btn" aria-disabled="true" role="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.4z"/></svg><span>Windows 版 · 即将上线</span></a></div>
-<div id="mac" class="platform"><a class="btn" aria-disabled="true" role="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C12 3 14 1 17 0c0 3-2 6-5 6ZM21 9c-4 3-3 7 1 9-4 9-6 4-10 4-3 0-5 5-9-4C0 10 5 4 10 7c4 2 6-4 11 2Z"/></svg><span>macOS 版 · 暂未推出</span></a></div>
+<div id="win" class="platform"><a class="btn" href="https://github.com/ApplePiglab/applepiglab.github.io/releases/download/v1.0.0/BaconPig-V1.0-Windows-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.4z"/></svg><span>下载 Windows 版 · V1.0</span></a><small id="state" aria-live="polite">正式安装版 · 39.41 MiB</small></div>
+<div id="mac" class="platform"><a class="btn" aria-disabled="true" role="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C12 3 14 1 17 0c0 3-2 6-5 6ZM21 9c-4 3-3 7 1 9-4 9-6 4-10 4-3 0-5 5-9-4C0 10 5 4 10 7c4 2 6-4 11 2Z"/></svg><span>macOS 版 · 敬请期待</span></a></div>
 </div>
 </div>
 <div class="art">
@@ -108,51 +118,25 @@ li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 <li><svg viewBox="0 0 60 60" aria-hidden="true"><rect class="pink" x="11" y="9" width="38" height="45" rx="5"/><rect x="11" y="9" width="35" height="42" rx="4"/><path d="M8 19h7M8 30h7M8 41h7M22 37h15M22 43h10"/><path class="pink" d="M30 31Q18 22 24 19Q27 17 30 21Q36 15 38 22Q38 25 30 31Z"/><path class="gold" d="M35 9V4h7v11l-4-3-3 3Z"/></svg><h3>便签与日记</h3><p>记录日常生活中的小事。</p></li>
 </ul></div></section>
 <section class="help"><h2>使用与更新</h2>
-<details><summary>安装教程</summary><p id="guide">正式发布后，这里会补充安装步骤。</p></details>
-<details><summary>常见问题</summary><p id="faq">正式发布后，这里会整理常见问题和解答。</p></details>
-<details><summary>更新日志</summary><p id="log">正式发布后，这里会记录每个版本的更新内容。</p></details>
+<details id="install"><summary>安装教程</summary>
+<p><b>第一次安装</b>　点击上方「下载 Windows 版 · V1.0」，下载 BaconPig-V1.0-Windows-Setup.exe。双击安装包，跟着向导选好独立的安装文件夹。安装完成后，从快捷方式启动猪培根。</p>
+<p><b>登录时自动启动</b>　右键点击猪培根，打开「软件设置 → 开机自启动」。这个选项在桌宠里设置，使用说明也可以随时回到本站查看。</p>
+<p><b>重装或更新</b>　先退出桌宠并备份存档。同版本选择「重新安装」，沿用原目录。以后可在「软件设置 → 检查更新」查看新版，再回到本站下载新安装包，按向导更新。</p>
+<p><b>卸载</b>　在 Windows 设置的「应用」列表中找到猪培根桌宠，选择卸载。默认保留个人存档，请仔细核对删除提示。</p>
+<p><b>安装遇到问题</b>　请检查下载是否完整、磁盘空间及安装目录的写入权限。本版安装包未签名。若 Windows 拦截或来源存疑，请停止安装，保留安全防护，不要绕过警告。<a href="guide.html#faq">查看常见问题</a></p></details>
+<details><summary>使用说明</summary><p>从第一次打招呼，到记下心情、收集专注纪念卡，慢慢认识你的桌面小伙伴。</p><p><a href="guide.html">查看完整使用说明</a></p></details>
+<details><summary>更新日志</summary>
+<!-- 后续正式版在此上方新增一篇 article，保留历史记录，日期使用独立的 time。 -->
+<article><h3>Windows V1.0 · 首次正式发布</h3><small id="date"><time datetime="2026-12-22">2026年12月22日</time></small>
+<p>打开键鼠联动，换一套喜欢的办公配色，分别调节键盘和鼠标的音效。
+在工作、学习、摸鱼和自由陪伴之间切换，看看培根今天会露出什么表情。
+去培根游乐场猜拳、点奶茶、拆盲盒，或给小花园浇浇水。
+完成专注计时，收集不同配色的纪念卡。
+用便签写下日常，勾掉待办，再翻开心情月历回顾这个月。
+支持手动和后台自动检查更新。</p></article>
+</details>
 </section>
 </main>
 <footer><b>Made with love by ApplePig Lab ♡</b><p>个人制作 · 非官方同人作品</p>本项目为个人制作的非官方同人桌宠，与猪培根官方无关联。原角色及相关素材版权归原权利人所有。</footer>
-<script>
-// ===== 发布配置开始 =====
-// version 版本号，url 安装包地址，date 发布日期，backup 备用地址。
-// 每个平台同时填写版本号和 HTTPS 地址后独立开放。下方反引号内可以直接换行。
-const releases = {
-  win: { version: "", url: "", date: "", backup: "" },
-  mac: { version: "", url: "", date: "", backup: "" }
-};
-const notes = {
-  guide: ``, // 安装教程
-  faq: ``,   // 常见问题
-  log: ``    // 更新日志
-};
-// ===== 发布配置结束 =====
-function valid(address) {
-  try { return new URL(address).protocol === 'https:' }
-  catch { return false }
-}
-for (const [id, release] of Object.entries(releases)) {
-  const {version,url,date,backup} = release;
-  if (!version.trim() || !valid(url)) continue;
-  const box = document.getElementById(id);
-  const link = box.querySelector('.btn');
-  link.href = url;
-  link.removeAttribute('aria-disabled');
-  link.querySelector('span').textContent = (id === 'win' ? 'Windows' : 'macOS') + ' 版 · 下载';
-  const info = document.createElement('small');
-  info.textContent = [version,date].filter(Boolean).join(' · ');
-  if (valid(backup)) {
-    const other = document.createElement('a');
-    other.href = backup;
-    other.textContent = '备用下载';
-    info.append(' · ', other);
-  }
-  box.append(info);
-}
-for (const [id,content] of Object.entries(notes)) {
-  if (content.trim()) document.getElementById(id).textContent = content;
-}
-</script>
-</body>
-</html>
+
+</body></html>
