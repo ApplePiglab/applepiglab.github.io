@@ -1,16 +1,19 @@
 {
-  "version": "1.0.0",
-  "displayVersion": "V1.0",
-  "releaseDate": "2026-12-22",
+  "version": "1.0.2",
+  "displayVersion": "V1.0.2",
+  "releaseDate": "2026-12-23",
+  "expires": "2027-12-23",
   "releaseChannel": "stable",
   "platform": "windows",
   "downloadUrl": "https://applepiglab.github.io/",
-  "sha256": "d6d83bcb21bd2ed0db101617b41f92d13145078a576a364f66a16c8a669f588b",
-  "expires": "2027-12-22",
   "releaseNotes": [
-    "猪培根桌宠 Windows V1.0"
+    "优化部分表情素材的透明度及显示效果。",
+    "统一主动互动气泡的字体和样式，长句自动换行。",
+    "优化回应按钮布局，修复部分按钮遮挡气泡的问题。",
+    "适当提高普通主动互动频率，保留原有免打扰规则。"
   ],
-  "size": 41329609,
+  "size": 41333672,
+  "sha256": "b86d9b35f58b9efe503b72ca4a9955c1890574f634981d378b619bcce4ecd8c2",
   "mandatory": false,
   "paused": false
 }
