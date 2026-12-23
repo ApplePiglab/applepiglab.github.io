@@ -1,19 +1,18 @@
 {
-  "version": "1.0.2",
-  "displayVersion": "V1.0.2",
+  "version": "1.0.3",
+  "displayVersion": "V1.0.3",
   "releaseDate": "2026-12-23",
   "expires": "2027-12-23",
   "releaseChannel": "stable",
   "platform": "windows",
   "downloadUrl": "https://applepiglab.github.io/",
   "releaseNotes": [
-    "优化部分表情素材的透明度及显示效果。",
-    "统一主动互动气泡的字体和样式，长句自动换行。",
-    "优化回应按钮布局，修复部分按钮遮挡气泡的问题。",
-    "适当提高普通主动互动频率，保留原有免打扰规则。"
+    "简化更新弹窗，详情可在官网查看。",
+    "修复版本标签显示不全的问题。",
+    "优化长版本号和屏幕缩放适配。"
   ],
-  "size": 41333672,
-  "sha256": "b86d9b35f58b9efe503b72ca4a9955c1890574f634981d378b619bcce4ecd8c2",
+  "size": 41335825,
+  "sha256": "9996812217acc75b73b0ae11d188c2a01842c6cf70533d6c7d3f3c73eeab2ace",
   "mandatory": false,
   "paused": false
 }
