@@ -99,7 +99,7 @@ li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 <p class="lead">把喜欢的猪培根养在电脑上吧！</p>
 <p class="sub">陪你打字，陪你学习，也陪你偷偷摸鱼。</p>
 <div class="downloads">
-<div id="win" class="platform"><a class="btn" href="https://github.com/ApplePiglab/applepiglab.github.io/releases/download/v1.0.2/BaconPig-V1.0.2-Windows-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.4z"/></svg><span>下载 Windows 版 · V1.0.2</span></a><small id="state" aria-live="polite">正式安装版 · 39.42 MiB</small></div>
+<div id="win" class="platform"><a class="btn" href="https://github.com/ApplePiglab/applepiglab.github.io/releases/download/v1.0.3/BaconPig-V1.0.3-Windows-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.4z"/></svg><span>下载 Windows 版 · V1.0.3</span></a><small id="state" aria-live="polite">正式安装版 · 39.42 MiB</small></div>
 <div id="mac" class="platform"><a class="btn" aria-disabled="true" role="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C12 3 14 1 17 0c0 3-2 6-5 6ZM21 9c-4 3-3 7 1 9-4 9-6 4-10 4-3 0-5 5-9-4C0 10 5 4 10 7c4 2 6-4 11 2Z"/></svg><span>macOS 版 · 敬请期待</span></a></div>
 </div>
 </div>
@@ -125,8 +125,12 @@ li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 <p><b>卸载</b>　在 Windows 设置的「应用」列表中找到猪培根桌宠，选择卸载。默认保留个人存档，请仔细核对删除提示。</p>
 <p><b>安装遇到问题</b>　请检查下载是否完整、磁盘空间及安装目录的写入权限。本版安装包未签名。若 Windows 拦截或来源存疑，请停止安装，保留安全防护，不要绕过警告。<a href="guide.html#faq">查看常见问题</a></p></details>
 <details><summary>使用说明</summary><p>从第一次打招呼，到记下心情、收集专注纪念卡，慢慢认识你的桌面小伙伴。</p><p><a href="guide.html">查看完整使用说明</a></p></details>
-<details><summary>更新日志</summary>
+<details id="changelog"><summary>更新日志</summary>
 <!-- 后续正式版在此上方新增一篇 article，保留历史记录，日期使用独立的 time。 -->
+<article><h3>Windows V1.0.3 · 软件更新弹窗优化</h3><small><time datetime="2026-12-23">2026年12月23日</time></small>
+<p>简化更新弹窗，详情可在官网查看。
+修复版本标签显示不全的问题。
+优化长版本号和屏幕缩放适配。</p></article>
 <article><h3>Windows V1.0.2 · 主动互动优化</h3><small><time datetime="2026-12-23">2026年12月23日</time></small>
 <p>优化部分表情素材的透明度及显示效果。
 统一主动互动气泡的字体及视觉样式。
@@ -144,4 +148,14 @@ li p{margin:0;max-width:none}h3{margin:0;font-size:17px}
 </main>
 <footer><b>Made with love by ApplePig Lab ♡</b><p>个人制作 · 非官方同人作品</p>本项目为个人制作的非官方同人桌宠，与猪培根官方无关联。原角色及相关素材版权归原权利人所有。</footer>
 
+<script>
+function openChangelog() {
+  if (location.hash !== '#changelog') return;
+  const section = document.getElementById('changelog');
+  section.open = true;
+  section.scrollIntoView();
+}
+window.addEventListener('hashchange', openChangelog);
+openChangelog();
+</script>
 </body></html>
